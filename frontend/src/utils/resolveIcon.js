@@ -1,0 +1,66 @@
+// Centralised icon registry.
+// Import all icons from the barrel export so Rollup can tree-shake unused ones.
+// Using named imports from the root package avoids sub-path resolution issues.
+import {
+  Dashboard       as DashboardIcon,
+  Map             as MapIcon,
+  TableChart      as TableChartIcon,
+  MonitorHeart    as MonitorHeartIcon,
+  ChevronLeft     as ChevronLeftIcon,
+  ChevronRight    as ChevronRightIcon,
+  Menu            as MenuIcon,
+  CheckCircle     as CheckCircleIcon,
+  Error           as ErrorIcon,
+  HelpOutline     as HelpOutlineIcon,
+  DirectionsBus   as DirectionsBusIcon,
+  Route           as RouteIcon,
+  People          as PeopleIcon,
+  WarningAmber    as WarningAmberIcon,
+  AccessTime      as AccessTimeIcon,
+  PlayArrow       as PlayArrowIcon,
+  Refresh         as RefreshIcon,
+  Add             as AddIcon,
+  Edit            as EditIcon,
+  Delete          as DeleteIcon,
+  Print           as PrintIcon,
+  Download        as DownloadIcon,
+  ExpandMore      as ExpandMoreIcon,
+  ExpandLess      as ExpandLessIcon,
+  Search          as SearchIcon,
+  FilterAlt       as FilterAltIcon,
+  Storage         as StorageIcon,
+} from "@mui/icons-material";
+
+const ICONS = {
+  Dashboard:      DashboardIcon,
+  Map:            MapIcon,
+  TableChart:     TableChartIcon,
+  MonitorHeart:   MonitorHeartIcon,
+  ChevronLeft:    ChevronLeftIcon,
+  ChevronRight:   ChevronRightIcon,
+  Menu:           MenuIcon,
+  CheckCircle:    CheckCircleIcon,
+  Error:          ErrorIcon,
+  HelpOutline:    HelpOutlineIcon,
+  DirectionsBus:  DirectionsBusIcon,
+  Route:          RouteIcon,
+  People:         PeopleIcon,
+  WarningAmber:   WarningAmberIcon,
+  AccessTime:     AccessTimeIcon,
+  PlayArrow:      PlayArrowIcon,
+  Refresh:        RefreshIcon,
+  Add:            AddIcon,
+  Edit:           EditIcon,
+  Delete:         DeleteIcon,
+  Print:          PrintIcon,
+  Download:       DownloadIcon,
+  ExpandMore:     ExpandMoreIcon,
+  ExpandLess:     ExpandLessIcon,
+  Search:         SearchIcon,
+  FilterAlt:      FilterAltIcon,
+  Storage:        StorageIcon,
+};
+
+export default function resolveIcon(name) {
+  return ICONS[name] ?? ICONS.HelpOutline;
+}
